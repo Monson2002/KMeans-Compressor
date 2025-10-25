@@ -1,0 +1,9 @@
+__pycache__
+
+compressed_imgs\
+sample_imgs\
+temp_compressed\
+
+#checkpoints
+output
+data
